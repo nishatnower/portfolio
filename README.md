@@ -7,7 +7,7 @@ Atlas or Turso/libSQL in production). Every public section is dynamic and editab
 protected **admin dashboard**.
 
 - **Package name:** `alex-morgan-portfolio` (private workspace monorepo, v1.0.0)
-- **Live frontend:** https://new-portpholio-frontend.vercel.app
+- **Live frontend:** https://nishatnower.vercel.app
 - **Live API:** https://new-portfolio-delta-ashen.vercel.app
 - **Admin:** `/admin` (seeded credentials below)
 - **Theme:** dark-first, glassmorphism UI with animated backgrounds, reveal-on-scroll,
