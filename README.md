@@ -6,7 +6,7 @@ A production-style developer portfolio, refactored from a single static HTML fil
 Atlas or Turso/libSQL in production). Every public section is dynamic and editable from a
 protected **admin dashboard**.
 
-- **Package name:** `alex-morgan-portfolio` (private workspace monorepo, v1.0.0)
+- **Package name:** `Nishat Nower-portfolio` (private workspace monorepo, v1.0.0)
 - **Live frontend:** https://nishatnower.vercel.app
 - **Live API:** https://new-portfolio-delta-ashen.vercel.app
 - **Admin:** `/admin` (seeded credentials below)
